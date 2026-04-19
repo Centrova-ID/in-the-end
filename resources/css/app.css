@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-cinzel: 'Cinzel', serif;
+    --font-rajdhani: 'Rajdhani', sans-serif;
+    --font-sans: 'Rajdhani', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Reusable form component styles */
+@utility label-style {
+    @apply block mb-1.5 font-cinzel text-xs font-semibold uppercase tracking-wider text-emerald-300/80;
+}
+
+@utility input-style {
+    @apply w-full rounded-lg border border-emerald-700/40 bg-[#0d2b1a]/60 px-4 py-2.5 text-sm text-emerald-100 placeholder-emerald-700 font-rajdhani
+           focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/50 focus:outline-none transition;
+}
+
+@utility error-style {
+    @apply mt-1 text-xs text-red-400;
+}
